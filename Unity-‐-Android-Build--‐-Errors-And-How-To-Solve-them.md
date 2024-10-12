@@ -29,4 +29,5 @@ This is sometimes happening due to fact that `Assets\Plugins\Android\AndroidMani
 
 this android value should com from your AdMod application setting definition.
 If this does not solve the issue that Check in the Player Settings:
+
 `Publishing Settings\Minify\Release = True`
