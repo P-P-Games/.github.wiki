@@ -12,11 +12,7 @@ find /Applications/Unity/Hub/Editor -name "sdkmanager" -exec {} --licenses \;
 
 ### (2) Error: Gradle sdk35 is not supported
 To avoid this kind of warning simply modify your file `Assets\Plugins\Android\gradleTemplate.properties` and add following row
-android.suppressUnsupportedCompileSdk=35
-
-this
-
-This is the MAC Os command that will find all SDK installation inside all Unity Editors and for each execute sdkmanager --licenses to accept them
-```shell
-find /Applications/Unity/Hub/Editor -name "sdkmanager" -exec {} --licenses \;
 ```
+android.suppressUnsupportedCompileSdk=35
+```
+this
