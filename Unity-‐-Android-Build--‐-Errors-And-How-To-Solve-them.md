@@ -15,4 +15,4 @@ To avoid this kind of warning simply modify your file `Assets\Plugins\Android\gr
 ```
 android.suppressUnsupportedCompileSdk=35
 ```
-this
+[source](https://discussions.unity.com/t/we-recommend-using-a-newer-android-gradle-plugin-to-use-compilesdk-34-how-to-solve/1506507)
